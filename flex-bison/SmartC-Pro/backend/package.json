@@ -1,0 +1,1 @@
+{"name":"smartc-pro-backend","version":"2.0.0","private":true,"type":"module","scripts":{"dev":"node server.js","build:compiler":"g++ -std=c++17 -O2 src/compiler.cpp -o smartc-compiler"},"dependencies":{"cors":"^2.8.5","express":"^4.21.2"}}

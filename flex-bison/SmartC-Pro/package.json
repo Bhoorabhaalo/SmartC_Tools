@@ -1,0 +1,14 @@
+{
+  "name": "smartc-pro",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm run build --prefix frontend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
